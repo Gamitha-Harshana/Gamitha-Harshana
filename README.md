@@ -38,6 +38,9 @@ class AboutMe:
         self.skills = {
             "programming_languages": [
                 "Python",
+                "Java",
+                "PHP",
+                "JavaScript"
                 "Mysql",
                 "HTML",
                 "CSS"
