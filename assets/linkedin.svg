@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64" role="img" aria-label="LinkedIn">
+<title>LinkedIn</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A0F24"/><stop offset="1" stop-color="#141033"/></linearGradient>
+<linearGradient id="tint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".09"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".45" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#30C3FF" stop-opacity=".5"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#30C3FF"/><stop offset="1" stop-color="#9B6BFF"/></linearGradient>
+<clipPath id="frame"><rect width="220" height="64" rx="22"/></clipPath>
+<radialGradient id="s0"><stop offset="0" stop-color="#4F7CFF" stop-opacity=".95"/><stop offset=".72" stop-color="#4F7CFF" stop-opacity=".55"/><stop offset="1" stop-color="#4F7CFF" stop-opacity="0"/></radialGradient><radialGradient id="b0"><stop offset="0" stop-color="#4F7CFF" stop-opacity=".55"/><stop offset="1" stop-color="#4F7CFF" stop-opacity="0"/></radialGradient><radialGradient id="s1"><stop offset="0" stop-color="#30C3FF" stop-opacity=".95"/><stop offset=".72" stop-color="#30C3FF" stop-opacity=".55"/><stop offset="1" stop-color="#30C3FF" stop-opacity="0"/></radialGradient><radialGradient id="b1"><stop offset="0" stop-color="#30C3FF" stop-opacity=".55"/><stop offset="1" stop-color="#30C3FF" stop-opacity="0"/></radialGradient><clipPath id="c0"><rect x="8" y="8" width="204" height="48" rx="18"/></clipPath>
+</defs>
+<style>
+.o{animation:drift 14s ease-in-out infinite alternate}
+.o1{animation-duration:18s;animation-direction:alternate-reverse}
+.o2{animation-duration:22s}
+@keyframes drift{from{transform:translate(-22px,-10px)}to{transform:translate(26px,14px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="220" height="64" fill="url(#bg)"/>
+<circle class="o o0" cx="30" cy="50" r="40" fill="url(#s0)"/><circle class="o o1" cx="190" cy="10" r="45" fill="url(#s1)"/>
+<g clip-path="url(#c0)"><rect x="8" y="8" width="204" height="48" rx="18" fill="#0D1530"/><circle class="o o0" cx="30" cy="50" r="64.0" fill="url(#b0)"/><circle class="o o1" cx="190" cy="10" r="72.0" fill="url(#b1)"/><rect x="8" y="8" width="204" height="48" rx="18" fill="url(#tint)"/></g><rect x="8" y="8" width="204" height="48" rx="18" fill="none" stroke="url(#rim)" stroke-width="1.4"/>
+<circle cx="52" cy="32" r="5" fill="#4F7CFF"/><text x="110" y="38" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle" >LinkedIn</text><text x="166" y="38" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#BFD4F5" text-anchor="middle" >↗</text>
+</g>
+</svg>
