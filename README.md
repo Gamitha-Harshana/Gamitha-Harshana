@@ -4,7 +4,7 @@
 
 <a href="https://www.linkedin.com/in/gamitha-harshana-647783321/"><img src="./assets/linkedin.svg" width="30%" alt="LinkedIn"></a>
 <a href="https://web.facebook.com/gamitha.harshana/"><img src="./assets/facebook.svg" width="30%" alt="Facebook"></a>
-<a href="https://gamitha-harshana.github.io/Portfolio/"><img src="./assets/portfolio.svg" width="30%" alt="Portfolio"></a>
+<a href="https://gamitha-me.vercel.app/"><img src="./assets/portfolio.svg" width="30%" alt="Portfolio"></a>
 
 <br><br>
 
